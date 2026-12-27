@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ayushahuja2707.github.io/Resume_Ayush/sitemap.xml
